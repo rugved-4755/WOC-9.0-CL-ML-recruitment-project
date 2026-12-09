@@ -24,3 +24,4 @@ plt.title("Area vs Pricing model")
 plt.plot(area,f_wb,c='b',label='our prediction')
 plt.legend()
 plt.show()
+
